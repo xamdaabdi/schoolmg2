@@ -1,0 +1,65 @@
+{% extends 'base.html' %}
+
+{% block title %}Student List{% endblock %}
+
+{% block content %}
+<div class="card">
+    <div class="card-header d-flex justify-content-between align-items-center">
+        <h4>Student List</h4>
+        <a href="{% url 'register:register' %}" class="btn btn-primary btn-sm">
+            Add Student
+        </a>
+    </div>
+    <div class="card-body">
+        <div class="table-responsive">
+            <table class="table table-striped">
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Course</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Nuradiin</td>
+                        <td>Nuradin@gmail.com</td>
+                        <td>Computer Science</td>
+                        <td>
+                            <a href="{% url 'register:student_detail' %}" class="btn btn-sm btn-info">
+                                View
+                            </a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Hana</td>
+                        <td>hana@gmail.com</td>
+                        <td>Business</td>
+                        <td>
+                            <a href="{% url 'register:student_detail' %}" class="btn btn-sm btn-info">
+                                View
+                            </a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Amiira</td>
+                        <td>Amiira@gmail.com</td>
+                        <td>Computer Science</td>
+                        <td>
+                            <a href="{% url 'register:student_detail' %}" class="btn btn-sm btn-info">
+                                View
+                            </a>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,111 @@
+{% extends 'base.html' %}
+
+{% block title %}Department Dashboard{% endblock %}
+
+{% block content %}
+<h1 class="mb-4">Department Dashboard</h1>
+
+<div class="row">
+    <div class="col-md-3">
+        <div class="card text-white bg-primary">
+            <div class="card-body">
+                <h5>Departments</h5>
+                <h2>0</h2>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card text-white bg-success">
+            <div class="card-body">
+                <h5>Students</h5>
+                <h2>0</h2>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card text-white bg-info">
+            <div class="card-body">
+                <h5>Teachers</h5>
+                <h2>0</h2>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card text-white bg-warning">
+            <div class="card-body">
+                <h5>Courses</h5>
+                <h2>0</h2>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row mt-4">
+    <div class="col-md-12">
+        <div class="card">
+            <div class="card-header d-flex justify-content-between align-items-center">
+                Departments
+                <a href="{% url 'depart:add_department' %}" class="btn btn-primary btn-sm">
+                    Add Department
+                </a>
+            </div>
+            <div class="card-body">
+                <div class="row">
+                    <div class="col-md-4 mb-3">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <h5>Computer Science</h5>
+                                <p><strong>Code:</strong> CS101</p>
+                                <p><strong>HOD:</strong> Dr. Smith</p>
+                                <a href="{% url 'depart:department_detail' %}" class="btn btn-primary btn-sm">
+                                    View Details
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-3">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <h5>Business</h5>
+                                <p><strong>Code:</strong> BUS101</p>
+                                <p><strong>HOD:</strong> Prof. Jones</p>
+                                <a href="{% url 'depart:department_detail' %}" class="btn btn-primary btn-sm">
+                                    View Details
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-3">
+                        <div class="card h-100">
+                            <div class="card-body">
+                                <h5>Engineering</h5>
+                                <p><strong>Code:</strong> ENG101</p>
+                                <p><strong>HOD:</strong> Dr. Brown</p>
+                                <a href="{% url 'depart:department_detail' %}" class="btn btn-primary btn-sm">
+                                    View Details
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row mt-4">
+    <div class="col-md-12">
+        <div class="card">
+            <div class="card-header">Quick Actions</div>
+            <div class="card-body">
+                <a href="{% url 'depart:add_department' %}" class="btn btn-primary w-100 mb-2">
+                    Add Department
+                </a>
+                <a href="{% url 'depart:department_list' %}" class="btn btn-success w-100">
+                    View All Departments
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,41 @@
+{% extends 'base.html' %}
+
+{% block title %}Student Detail{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-8">
+        <div class="card">
+            <div class="card-header">
+                <h4>Student Details</h4>
+            </div>
+            <div class="card-body">
+                <div class="row">
+                    <div class="col-md-4 text-center">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop&crop=face" 
+                             class="rounded-circle img-fluid" width="150" height="150" alt="Student">
+                        <h5 class="mt-3">John Doe</h5>
+                        <span class="badge bg-success">Active</span>
+                    </div>
+                    <div class="col-md-8">
+                        <p><strong>Full Name:</strong> John Doe</p>
+                        <p><strong>Email:</strong> john@example.com</p>
+                        <p><strong>Phone:</strong> +1 234 567 890</p>
+                        <p><strong>Course:</strong> Computer Science</p>
+                        <p><strong>Address:</strong> 123 Main Street, NY</p>
+                        <p><strong>Enrollment Date:</strong> 2024-01-15</p>
+                    </div>
+                </div>
+                <hr>
+                <div class="d-flex gap-2">
+                    <a href="{% url 'register:student_list' %}" class="btn btn-secondary">
+                        Back
+                    </a>
+                    <button class="btn btn-warning">Edit</button>
+                    <button class="btn btn-danger">Delete</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,79 @@
+{% extends 'base.html' %}
+
+{% block title %}Payment List{% endblock %}
+
+{% block content %}
+<div class="card">
+    <div class="card-header d-flex justify-content-between align-items-center">
+        <h4>Payment List</h4>
+        <a href="{% url 'fee:add_payment' %}" class="btn btn-success btn-sm">
+            Add Payment
+        </a>
+    </div>
+    <div class="card-body">
+        <div class="table-responsive">
+            <table class="table table-striped">
+                <thead>
+                    <tr>
+                        <th>Student</th>
+                        <th>Amount</th>
+                        <th>Method</th>
+                        <th>Status</th>
+                        <th>Date</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Hamda Abdi</td>
+                        <td>$50</td>
+                        <td>Cash</td>
+                        <td><span class="badge bg-success">Paid</span></td>
+                        <td>2026-20-6</td>
+                        <td>
+                            <a href="{% url 'fee:payment_detail' %}" class="btn btn-sm btn-info">
+                                View
+                            </a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Sumaya Ali</td>
+                        <td>$30</td>
+                        <td>Bank Transfer</td>
+                        <td><span class="badge bg-warning">Pending</span></td>
+                        <td>2026-22-6</td>
+                        <td>
+                            <a href="{% url 'fee:payment_detail' %}" class="btn btn-sm btn-info">
+                                View
+                            </a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Ahmed Hassan</td>
+                        <td>$10</td>
+                        <td>Credit Card</td>
+                        <td><span class="badge bg-danger">Overdue</span></td>
+                        <td>2026-18-6</td>
+                        <td>
+                            <a href="{% url 'fee:payment_detail' %}" class="btn btn-sm btn-info">
+                                View
+                            </a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>Nuradin Mohamed</td>
+                        <td>$20</td>
+                        <td>Mobile Money</td>
+                        <td><span class="badge bg-success">Paid</span></td>
+                        <td>2026-19-6</td>
+                        <td>
+                            <a href="{% url 'fee:payment_detail' %}" class="btn btn-sm btn-info">
+                                View
+                            </a>
+                        </td>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,49 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Department Detail{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-8">
+        <div class="card">
+            <div class="card-header">
+                <h4>Department Details</h4>
+            </div>
+            <div class="card-body">
+                <div class="row">
+                    <div class="col-md-6">
+                        <p><strong>Department Name:</strong> Computer Science</p>
+                        <p><strong>Code:</strong> 1155</p>
+                        <p><strong>Head of Department:</strong> Muniira</p>
+                        <p><strong>Email:</strong> cs@school.com</p>
+                    </div>
+                    <div class="col-md-6">
+                        <p><strong>Phone:</strong> 0634705572</p>
+                        <p><strong>Students:</strong> 10</p>
+                        <p><strong>Established:</strong> 2026</p>
+                        <p><strong>Status:</strong> <span class="badge bg-success">Active</span></p>
+                    </div>
+                </div>
+                
+                <hr>
+                
+                <h5>Description</h5>
+                <p>The Computer Science department offers comprehensive programs in software development, artificial intelligence, and data science.</p>
+                
+                <div class="mt-3">
+                    <img src="{% static 'images/school4.jpg' %}" class="img-fluid rounded" alt="Department">
+                </div>
+                
+                <div class="mt-4 d-flex gap-2">
+                    <a href="{% url 'depart:department_list' %}" class="btn btn-secondary">
+                        Back to List
+                    </a>
+                    <button class="btn btn-warning">Edit</button>
+                    <button class="btn btn-danger">Delete</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

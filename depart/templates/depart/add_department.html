@@ -1,0 +1,60 @@
+{% extends 'base.html' %}
+
+{% block title %}Add Department{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-8">
+        <div class="card">
+            <div class="card-header">
+                <h4>Add New Department</h4>
+            </div>
+            <div class="card-body">
+                <form>
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label">Department Name</label>
+                            <input type="text" class="form-control" placeholder="Enter department name">
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label">Department Code</label>
+                            <input type="text" class="form-control" placeholder="Enter code">
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label">Head of Department</label>
+                            <input type="text" class="form-control" placeholder="Enter HOD name">
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label">Email</label>
+                            <input type="email" class="form-control" placeholder="Enter email">
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label">Phone</label>
+                            <input type="text" class="form-control" placeholder="Enter phone">
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label">Student Count</label>
+                            <input type="number" class="form-control" placeholder="Enter number" value="0">
+                        </div>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Established Date</label>
+                        <input type="date" class="form-control">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Description</label>
+                        <textarea class="form-control" rows="4" placeholder="Enter description"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100">
+                        Save Department
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

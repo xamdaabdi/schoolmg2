@@ -1,0 +1,39 @@
+{% extends 'base.html' %}
+
+{% block title %}Payment Detail{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-8">
+        <div class="card">
+            <div class="card-header">
+                <h4>Payment Details</h4>
+            </div>
+            <div class="card-body">
+                <div class="row">
+                    <div class="col-md-6">
+                        <p><strong>Student Name:</strong> John Doe</p>
+                        <p><strong>Student ID:</strong> STU-001</p>
+                        <p><strong>Amount:</strong> $500</p>
+                        <p><strong>Payment Method:</strong> Cash</p>
+                    </div>
+                    <div class="col-md-6">
+                        <p><strong>Status:</strong> <span class="badge bg-success">Paid</span></p>
+                        <p><strong>Payment Date:</strong> 2024-01-15</p>
+                        <p><strong>Reference:</strong> #PAY-001</p>
+                        <p><strong>Description:</strong> Tuition fee</p>
+                    </div>
+                </div>
+                <hr>
+                <div class="d-flex gap-2">
+                    <a href="{% url 'fee:payment_list' %}" class="btn btn-secondary">
+                        Back
+                    </a>
+                    <button class="btn btn-warning">Edit</button>
+                    <button class="btn btn-danger">Delete</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

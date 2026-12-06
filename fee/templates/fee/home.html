@@ -1,0 +1,66 @@
+{% extends 'base.html' %}
+
+{% block title %}Fee Dashboard{% endblock %}
+
+{% block content %}
+<h1 class="mb-4">Fee Dashboard</h1>
+
+<div class="row">
+    <div class="col-md-3">
+        <div class="card text-white bg-primary">
+            <div class="card-body">
+                <h5>Total</h5>
+                <h2>$0</h2>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card text-white bg-success">
+            <div class="card-body">
+                <h5>Paid</h5>
+                <h2>0</h2>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card text-white bg-warning">
+            <div class="card-body">
+                <h5>Pending</h5>
+                <h2>0</h2>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-3">
+        <div class="card text-white bg-danger">
+            <div class="card-body">
+                <h5>Overdue</h5>
+                <h2>0</h2>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row mt-4">
+    <div class="col-md-6">
+        <div class="card">
+            <div class="card-header">Recent Payments</div>
+            <div class="card-body">
+                <p class="text-center text-muted">No payments yet</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-6">
+        <div class="card">
+            <div class="card-header">Quick Actions</div>
+            <div class="card-body">
+                <a href="{% url 'fee:add_payment' %}" class="btn btn-primary w-100 mb-2">
+                    Add Payment
+                </a>
+                <a href="{% url 'fee:payment_list' %}" class="btn btn-success w-100">
+                    View Payments
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
